@@ -83,17 +83,6 @@ I build complete, deployable ML systems rather than notebook-only experiments - 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
 
-## 📊 GitHub Analytics & Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BhimAIEngineer&bg_color=0D1117&color=00C9FF&line=00C9FF&point=FFFFFF&area=true&hide_border=true&area_color=2C5364" alt="GitHub Contribution Graph" width="95%" />
-
-</div>
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
-
 ## 🧩 LeetCode Stats
 
 <div align="center">
