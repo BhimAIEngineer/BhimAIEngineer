@@ -74,15 +74,6 @@ I build complete, deployable ML systems rather than notebook-only experiments - 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
 
-### 💻 Live Terminal Session
-
-<div align="center">
-<img src="./Terminal animation.svg" width="95%" alt="Animated Terminal" />
-</div>
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
-
 ## 🧩 LeetCode Stats
 
 <div align="center">
