@@ -96,7 +96,7 @@ timeline
 
 | Role | Organization | Duration | Focus |
 |:---|:---|:---|:---|
-| 🟢 **ML Intern** | SmartED Innovations (EdTech, remote) | Jun 2026 – Present | ML model training, data pipelines, NLP/LLM features |
+| 🟢 **ML Intern** | SmartED Innovations (EdTech, remote) | Jun 2026 – Aug 2026 | ML model training, data pipelines, NLP/LLM features |
 | 🔵 **MCA, AI/ML Specialization** | Uttaranchal University | Aug 2025 – Present | Python, ML, Deep Learning, NLP, Data Viz |
 | 🟣 **Data Scientist** | TCS — Fortune 500 retail technology account | ~3.8 yrs, ended Jul 2025 | Demand forecasting, NLP, computer vision |
 
