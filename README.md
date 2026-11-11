@@ -47,10 +47,11 @@
 
 <img align="right" width="360" src="https://raw.githubusercontent.com/DenverCoder1/DenverCoder1/main/desktop.gif" alt="Coding Animation" />
 
-Machine Learning Engineer / Data Scientist with **3.8 years of experience at TCS**, working on a Fortune 500 retail technology account across demand forecasting, NLP, and computer vision. Currently pursuing an **MCA specializing in AI/ML** at Uttaranchal University, and working as an **ML Intern at SmartED Innovations**.
+Hi, I'm Bhim, a Machine Learning Engineer and Data Scientist who enjoys turning messy, real-world problems into ML systems that actually run in production.
 
-I build complete, deployable ML systems rather than notebook-only experiments - each project ships with an API, containerization, and (where relevant) experiment tracking.
+For almost four years at **TCS**, I worked on a Fortune 500 retail technology account, building demand forecasting, NLP, and computer vision solutions that had to perform reliably at scale. That experience taught me that a good model is only half the job. The other half is the data pipeline, the API, the deployment, and the monitoring around it.
 
+I'm now completing my **MCA in AI/ML at Uttaranchal University**, and I recently finished an **ML internship at SmartED Innovations**, where I worked on model training, data pipelines, and NLP/LLM features. Alongside my studies, I build end-to-end projects in public. Each one ships with an API, Docker containerization, experiment tracking, and CI where it makes sense.
 ```
 > "Code that ships, not code that stays in a notebook."
 ```
