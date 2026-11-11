@@ -165,6 +165,33 @@ Production-grade system combining a CNN for image-based diagnosis with a custom 
 
 <br/>
 
+<details>
+<summary><b>📄 <a href="https://github.com/BhimAIEngineer/doc-extraction-agent">Document Extraction Agent</a></b></summary>
+<br/>
+
+LangGraph-based agent that extracts structured data from documents, shipped with an evaluation harness so extraction quality is measured instead of assumed.
+
+`Python` `LangGraph` `Agentic Workflows` `Evaluation Harness`
+</details>
+
+<details>
+<summary><b>🚓 KSP Crime Intelligence Chatbot</b> — <i>hackathon build</i></summary>
+<br/>
+
+Multilingual crime-intelligence assistant built for a police-department hackathon challenge: natural-language querying over crime data, 7-language support, voice input/output, interactive visualizations, and auto-generated PDF reports.
+
+`React` `NLP` `Multilingual` `Data Visualization`
+</details>
+
+<details>
+<summary><b>🌐 <a href="https://bhimaiengineer.github.io/bhim-portfolio/">AI/ML Portfolio Website</a></b> — <i>live</i></summary>
+<br/>
+
+Personal portfolio site, live on GitHub Pages, showcasing projects across Generative AI, Agentic AI, NLP, Computer Vision, and Deep Learning. Source on [GitHub](https://github.com/BhimAIEngineer/bhim-portfolio).
+
+`HTML` `CSS` `JavaScript` `GitHub Pages`
+</details>
+
 ## 🧰 Technical Skills
 
 **Data Science / Classical ML**
