@@ -89,16 +89,16 @@ I build complete, deployable ML systems rather than notebook-only experiments - 
 ```mermaid
 timeline
     title Career Timeline
-    2021 – 2025 : Data Scientist @ TCS (Fortune 500 retail account)
-    2025 – Present : MCA, AI/ML Specialization @ Uttaranchal University
-    2026 – Present : ML Intern @ SmartED Innovations
+    Dec 2021 – Jun 2025 : Data Scientist @ TCS (Fortune 500 retail account)
+    Aug 2025 – Present : MCA, AI/ML Specialization @ Uttaranchal University
+    Jun 2026 – Aug 2026 : ML Intern @ SmartED Innovations
 ```
 
 | Role | Organization | Duration | Focus |
 |:---|:---|:---|:---|
 | 🟢 **ML Intern** | SmartED Innovations (EdTech, remote) | Jun 2026 – Aug 2026 | ML model training, data pipelines, NLP/LLM features |
 | 🔵 **MCA, AI/ML Specialization** | Uttaranchal University | Aug 2025 – Present | Python, ML, Deep Learning, NLP, Data Viz |
-| 🟣 **Data Scientist** | TCS — Fortune 500 retail technology account | ~3.8 yrs, ended Jul 2025 | Demand forecasting, NLP, computer vision |
+| 🟣 **Data Scientist** | TCS - Fortune 500 retail technology account | ~3.8 yrs, ended Jun 2025 | Demand forecasting, NLP, computer vision |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
 
