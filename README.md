@@ -56,11 +56,14 @@ I'm now completing my **MCA in AI/ML at Uttaranchal University**, and I recently
 > "Code that ships, not code that stays in a notebook."
 ```
 
-
-🔭 **Building** - production-grade ML projects: computer vision, predictive maintenance, and multi-agent LLM systems
+🔭 **Building** - production-grade ML projects: computer vision, predictive maintenance, and multi-agent LLM systems 
+<br clear="both"/>
 🌱 **Learning** - agentic AI, LangGraph orchestration, and MLOps at scale
+<br clear="both"/>
 👯 **Collaborating on** - computer vision, predictive maintenance, and multi-agent LLM projects
+<br clear="both"/>
 💬 **Ask me about** - Python, ML/DL, NLP, CV, FastAPI, Docker, MLflow
+<br clear="both"/>
 📫 **Open to** - Data Scientist and Machine Learning Engineer roles
 
 <br clear="both"/>
