@@ -87,10 +87,10 @@
 
 ## 🧩 LeetCode Stats
 
-<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://leetcode.com/static/images/badges/2024/gif/2024-02.gif" width="70" /></a>
-<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://leetcode.com/static/images/badges/2024/gif/2024-03.gif" width="70" /></a>
-<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-200.gif" width="70" /></a>
-<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-100.gif" width="70" /></a>
+<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://leetcode.com/static/images/badges/2024/gif/2024-02.gif" width="100" /></a>
+<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://leetcode.com/static/images/badges/2024/gif/2024-03.gif" width="100" /></a>
+<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-200.gif" width="100" /></a>
+<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-100.gif" width="100" /></a>
 
 <a href="https://leetcode.com/bhim-rajbhar/">
   <img src="https://leetcard.jacoblin.cool/bhim-rajbhar?theme=dark&font=Nunito&ext=heatmap" width="1200" />
