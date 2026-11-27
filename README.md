@@ -81,9 +81,14 @@ I'm now completing my **MCA in AI/ML at Uttaranchal University**, and I recently
 
 ## 🧩 LeetCode
 
-[![](https://leetcode.com/static/images/badges/2024/gif/2024-02.gif)](https://leetcode.com/bhim-rajbhar/) [![](https://leetcode.com/static/images/badges/2024/gif/2024-03.gif)](https://leetcode.com/bhim-rajbhar/) [![](https://assets.leetcode.com/static_assets/marketing/2024-200.gif)](https://leetcode.com/bhim-rajbhar/) [![](https://assets.leetcode.com/static_assets/marketing/2024-100.gif)](https://leetcode.com/bhim-rajbhar/)
+<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://leetcode.com/static/images/badges/2024/gif/2024-02.gif" width="70" /></a>
+<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://leetcode.com/static/images/badges/2024/gif/2024-03.gif" width="70" /></a>
+<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-200.gif" width="70" /></a>
+<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-100.gif" width="70" /></a>
 
-[![](https://leetcard.jacoblin.cool/bhim-rajbhar?theme=dark&font=Nunito&ext=heatmap)](https://leetcode.com/bhim-rajbhar/)
+<a href="https://leetcode.com/bhim-rajbhar/">
+  <img src="https://leetcard.jacoblin.cool/bhim-rajbhar?theme=dark&font=Nunito&ext=heatmap" width="650" />
+</a>
 
 ---
 
