@@ -41,12 +41,23 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
-
 ## 👨‍💻 About Me
 
-### Hi, I'm Bhim 👋 - Data Scientist & Machine Learning Engineer
-**I build ML systems that work in the real world, not just in notebooks.** From data pipelines to APIs to monitoring after launch.
+<div align="center">
+
+### Hi, I'm Bhim 👋
+
+**Data Scientist & Machine Learning Engineer who ships ML to production, not just notebooks.**<br/>
+Data pipelines, APIs, deployment, and monitoring after launch.
+
+<img src="https://img.shields.io/badge/Experience-3%2B_Years-00c9ff?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/Certifications-3-00FF88?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/Certified-GCP_%7C_Azure-4285F4?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/Status-Open_to_Work-FFA116?style=for-the-badge&labelColor=0D1117" />
+
+</div>
+
+<br/>
 
 > "Code that ships, not code that stays in a notebook."
 
@@ -59,132 +70,96 @@
 | 📫 **Open to** | Data Scientist and ML Engineer roles |
 
 ### ✨ What I've Done
-- 📈 **Forecasting:** Built and tested demand forecasting models (ARIMA, Prophet, LSTM) for a large retail client
-- 🔍 **NLP and Vision:** Delivered BERT-based product search ranking, sentiment analysis, and quality-control computer vision
-- ⚙️ **Production ML:** Shipped models through FastAPI, Docker, Kubernetes, MLflow, and CI/CD
-- 🛡️ **Model monitoring:** Built drift detection with Prometheus so predictions stay trustworthy over time
-- 🤖 **LLM apps:** Built features with LangChain and the OpenAI API
+
+| | |
+|:---|:---|
+| 📈 **Forecasting** | Built and tested demand forecasting models (ARIMA, Prophet, LSTM) for a large retail client |
+| 🔍 **NLP & Vision** | BERT-based product search ranking, sentiment analysis, and quality-control computer vision |
+| ⚙️ **Production ML** | Shipped models through FastAPI, Docker, Kubernetes, MLflow, and CI/CD |
+| 🛡️ **Monitoring** | Prometheus-based drift detection so predictions stay trustworthy over time |
+| 🤖 **LLM Apps** | Built features with LangChain and the OpenAI API |
 
 ### 🏅 Certifications
+
 ![GCP](https://img.shields.io/badge/Google_Cloud-Professional_ML_Engineer-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft-Azure_Data_Scientist-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Microsoft-Power_BI_Analyst-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ### 🚀 Right Now
-🔭 **Building:** computer vision, predictive maintenance, and multi-agent AI systems
-<br/>
-🌱 **Learning:** agentic AI, LangGraph, and MLOps at scale
-<br/>
+
+🔭 **Building:** computer vision, predictive maintenance, and multi-agent AI systems<br/>
+🌱 **Learning:** agentic AI, LangGraph, and MLOps at scale<br/>
 💬 **Ask me about:** Python, ML/DL, NLP, Computer Vision, FastAPI, Docker, MLflow
-
-### 🪐 Tech Orbit - Live SVG Visualization
-
-<div align="center">
-<img src="./tech-orbit.svg" width="1000" alt="Animated Tech Orbit" />
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
-
-## 🧩 LeetCode Stats
-
-<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://leetcode.com/static/images/badges/2024/gif/2024-02.gif" width="100" /></a>
-<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://leetcode.com/static/images/badges/2024/gif/2024-03.gif" width="100" /></a>
-<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-200.gif" width="100" /></a>
-<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-100.gif" width="100" /></a>
-
-<a href="https://leetcode.com/bhim-rajbhar/">
-  <img src="https://leetcard.jacoblin.cool/bhim-rajbhar?theme=dark&font=Nunito&ext=heatmap" width="1200" />
-</a>
-
----
-
-## 💼 Professional Experience
-
-```mermaid
-timeline
-    title Career Timeline
-    Dec 2021 – Jun 2025 : Data Scientist @ TCS (Fortune 500 retail account)
-    Aug 2025 – Present : MCA, AI/ML Specialization @ Uttaranchal University
-    Jun 2026 – Aug 2026 : ML Intern @ SmartED Innovations
-```
-
-| Role | Organization | Duration | Focus |
-|:---|:---|:---|:---|
-| 🟢 **ML Intern** | SmartED Innovations (EdTech, remote) | Jun 2026 – Aug 2026 | ML model training, data pipelines, NLP/LLM features |
-| 🔵 **MCA, AI/ML Specialization** | Uttaranchal University | Aug 2025 – Present | Python, ML, Deep Learning, NLP, Data Viz |
-| 🟣 **Data Scientist** | TCS - Fortune 500 retail technology account | ~3.8 yrs, ended Jun 2025 | Demand forecasting, NLP, computer vision |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
 
 ## 🛠️ Featured Projects
 
-<details open>
-<summary><b>💳 <a href="https://github.com/BhimAIEngineer/financial_fraud_detection">Financial Fraud Detection</a></b></summary>
-<br/>
-
-Fraud classifier (Logistic Regression and XGBoost) trained on data with under 0.2% fraud, using class weights and SMOTE and judged on PR-AUC and recall, since accuracy says little at that imbalance. The decision threshold is tuned against a cost function that treats a missed fraud case as 10x worse than a false alarm, and SHAP explains individual predictions.
-
-`Python` `scikit-learn` `XGBoost` `imbalanced-learn` `SHAP` `SMOTE` `PR-AUC`
-</details>
-
-<details>
-<summary><b>🧪 <a href="https://github.com/BhimAIEngineer/ab-testing-framework">A/B Testing & Experimentation Framework</a></b></summary>
-<br/>
-
-End-to-end framework simulating a search-ranking rollout for 20,000 users. Sample ratio mismatch and pre-period checks confirm the randomization before any result is read. The effect is tested with chi-square, Welch's t-test, Mann-Whitney U and a bootstrap confidence interval. CUPED variance reduction cut variance by about 5% on simulated data, and a Streamlit dashboard serves stakeholders.
-
-`Python` `Hypothesis Testing` `Bootstrap` `CUPED` `SRM Analysis` `Streamlit`
-</details>
+| Project | What it does | Tech |
+|:---|:---|:---|
+| 💳 **[Financial Fraud Detection](https://github.com/BhimAIEngineer/financial_fraud_detection)** | Fraud classifier on data with under 0.2% fraud. Judged on PR-AUC and recall, with a cost-tuned threshold (a missed fraud is 10x worse than a false alarm) and SHAP explanations. | `XGBoost` `SMOTE` `SHAP` `scikit-learn` |
+| 👥 **[Customer Churn & Cohort LTV](https://github.com/BhimAIEngineer/churn-ltv-framework)** | Churn and lifetime value framework with AUC 0.88 on 3-month churn. Survival analysis and cohorts separate high-value from at-risk customers. | `Python` `XGBoost` `Survival Analysis` `Streamlit` |
+| 🧪 **[A/B Testing Framework](https://github.com/BhimAIEngineer/ab-testing-framework)** | Simulates a search-ranking rollout for 20,000 users with SRM checks, CUPED variance reduction, bootstrap CI, and a stakeholder dashboard. | `SciPy` `CUPED` `Bootstrap` `Streamlit` |
+| 🏭 **[Industrial Defect Detection](https://github.com/BhimAIEngineer/industrial-defect-detection)** | Real-time defect detection for manufacturing lines. Served via API, containerized, tracked with experiments, with CI and a live dashboard. | `YOLOv8` `FastAPI` `Docker` `MLflow` |
+| ✈️ **[Predictive Maintenance (RUL)](https://github.com/BhimAIEngineer/predictive-maintenance-rul)** | Remaining Useful Life prediction on NASA CMAPSS turbofan data, with a cost simulation showing the case for predictive over reactive maintenance. | `XGBoost` `LSTM` `FastAPI` `Streamlit` |
+| 📄 **[Document Extraction Agent](https://github.com/BhimAIEngineer/doc-extraction-agent)** | LangGraph agent that extracts structured data from documents, with an evaluation harness so quality is measured, not assumed. | `LangGraph` `Agentic Workflows` `Evaluation` |
 
 <details>
-<summary><b>👥 <a href="https://github.com/BhimAIEngineer/churn-ltv-framework">Customer Churn & Cohort LTV Prediction</a></b></summary>
+<summary><b>➕ More projects</b></summary>
 <br/>
 
-End-to-end churn and customer lifetime value framework. Behavioral and trend features reach an AUC of 0.88 on 3-month churn prediction. Survival analysis and cohort segmentation separate high-value customers from at-risk ones, and a Streamlit dashboard lets stakeholders reproduce the retention results.
+| Project | What it does | Tech |
+|:---|:---|:---|
+| 🏥 **[Multi-Agent Healthcare Triage](https://github.com/BhimAIEngineer/healthcare-triage-agent)** *(in progress)* | Cooperating LangGraph agents split triage work instead of one giant prompt, combining image and tabular diagnosis with explainable predictions. | `LangGraph` `LLM Orchestration` `SHAP` |
+| 🩺 **Disease Prediction & Medical Diagnosis** | CNN for image-based diagnosis plus a custom ANN for tabular diagnosis, with explainability, an API layer, containers, and CI. | `ResNet50` `SHAP` `FastAPI` `Docker` `MLflow` |
+| 🚓 **KSP Crime Intelligence Chatbot** *(hackathon)* | Multilingual crime-data assistant: natural-language queries, 7 languages, voice input/output, charts, and auto-generated PDF reports. | `React` `NLP` `Data Visualization` |
+| 🌐 **[AI/ML Portfolio Website](https://bhimaiengineer.github.io/bhim-portfolio/)** *(live)* | Personal site on GitHub Pages showcasing projects across GenAI, Agentic AI, NLP, and Computer Vision. | `HTML` `CSS` `JavaScript` |
 
-`Python` `scikit-learn` `XGBoost` `Survival Analysis` `Cohort Analysis` `Streamlit`
 </details>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
 
 ## 🧰 Technical Skills
 
-**Data Science / Classical ML**
-![Python](https://img.shields.io/badge/-Python-14354C?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![XGBoost](https://img.shields.io/badge/-XGBoost-0d6efd?style=flat-square)
-![Scikit--learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+| Area | Tools |
+|:---|:---|
+| **Data Science & ML** | ![Python](https://img.shields.io/badge/-Python-14354C?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/-XGBoost-0d6efd?style=flat-square) |
+| **Deep Learning** | ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/-Keras-D00000?style=flat-square&logo=keras&logoColor=white) |
+| **NLP** | ![HuggingFace](https://img.shields.io/badge/-HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![BERT](https://img.shields.io/badge/-BERT-FF6F61?style=flat-square) ![NLTK](https://img.shields.io/badge/-NLTK-306998?style=flat-square) |
+| **GenAI & Agents** | ![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square) ![OpenAI](https://img.shields.io/badge/-OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![FAISS](https://img.shields.io/badge/-FAISS-4B8BBE?style=flat-square) ![ChromaDB](https://img.shields.io/badge/-ChromaDB-4B8BBE?style=flat-square) |
+| **Computer Vision** | ![YOLOv8](https://img.shields.io/badge/-YOLOv8-00FFFF?style=flat-square&logoColor=black) ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) |
+| **MLOps & Deployment** | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![MLflow](https://img.shields.io/badge/-MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Prometheus](https://img.shields.io/badge/-Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) |
+| **Analytics & Tools** | ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Power BI](https://img.shields.io/badge/-Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
+| **Cloud** | ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) |
 
-**Deep Learning**
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/-Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
 
-**NLP**
-![HuggingFace](https://img.shields.io/badge/-HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![NLTK](https://img.shields.io/badge/-NLTK-306998?style=flat-square)
-![BERT](https://img.shields.io/badge/-BERT-FF6F61?style=flat-square)
+## 💼 Experience
 
-**Generative AI / Agents**
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square)
-![OpenAI](https://img.shields.io/badge/-OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-![FAISS](https://img.shields.io/badge/-FAISS-4B8BBE?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/-ChromaDB-4B8BBE?style=flat-square)
+| Role | Organization | Duration | Focus |
+|:---|:---|:---|:---|
+| 🟢 **ML Intern** | SmartED Innovations (EdTech, remote) | Jun 2026 – Aug 2026 | ML model training, data pipelines, NLP/LLM features |
+| 🔵 **MCA, AI/ML Specialization** | Uttaranchal University | Aug 2025 – Present | Python, ML, Deep Learning, NLP, Data Viz |
+| 🟣 **Data Scientist** | TCS (Fortune 500 retail technology account) | Dec 2021 – Jun 2025 (~3.8 yrs) | Demand forecasting, NLP, computer vision |
 
-**Computer Vision**
-![YOLOv8](https://img.shields.io/badge/-YOLOv8-00FFFF?style=flat-square&logoColor=black)
-![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
 
-**MLOps / Deployment**
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![MLflow](https://img.shields.io/badge/-MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+## 🧩 LeetCode
 
-**Cloud**
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-200.gif" width="90" /></a>
+<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-100.gif" width="90" /></a>
+
+<a href="https://leetcode.com/bhim-rajbhar/">
+  <img src="https://leetcard.jacoblin.cool/bhim-rajbhar?theme=dark&font=Nunito&ext=heatmap" width="100%" />
+</a>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
+
+### 🪐 Tech Orbit
+
+<div align="center">
+<img src="./tech-orbit.svg" width="100%" alt="Animated Tech Orbit" />
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
 
@@ -192,17 +167,16 @@ End-to-end churn and customer lifetime value framework. Behavioral and trend fea
 
 | 🎯 Degree | 🏫 Institution | 📅 Year | 🧩 Highlights |
 |:---|:---|:---|:---|
-| **MCA (AI/ML Specialization)** | Uttaranchal University | 2025 – Present | `Python` `Artificial Intelligence` `Machine Learning` `Deep Learning` `NLP` `Computer Vision` `Data Viz` `Advanced Java` `Information Retrieval` `Design & Analysis of Algorithms` |
-| **B.Sc - IT** | University of Mumbai | 2018 – 2021 | `Programming Fundamentals` `DBMS` `Data Structures` `Web Technologies` `OOP Concepts` `Computer Networks` `Operating Systems` `Software Engineering` |
+| **MCA (AI/ML Specialization)** | Uttaranchal University | 2025 – Present | `Machine Learning` `Deep Learning` `NLP` `Computer Vision` `Information Retrieval` `Design & Analysis of Algorithms` `Advanced Java` |
+| **B.Sc - IT** | University of Mumbai | 2018 – 2021 | `Python` `DBMS` `Data Structures` `Operating Systems` `Computer Networks` `Software Engineering` |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
-
 
 ## 🌟 Let's Connect!
 
 <div align="center">
 
-I'm always open to **collaborations**, **mentorship**, or **exciting opportunities** - feel free to reach out!
+I'm open to **opportunities**, **collaborations**, and **mentorship**. Feel free to reach out!
 
 <a href="mailto:bhimrajbhar.ai.engineer@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://linkedin.com/in/bhimaiengineer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -212,7 +186,7 @@ I'm always open to **collaborations**, **mentorship**, or **exciting opportuniti
 
 <br/>
 
-**"Building complete, deployable ML systems - one project at a time." ✨**
+**"Building complete, deployable ML systems, one project at a time." ✨**
 
 </div>
 
