@@ -45,30 +45,35 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="360" src="https://raw.githubusercontent.com/DenverCoder1/DenverCoder1/main/desktop.gif" alt="Coding Animation" />
+### Hi, I'm Bhim 👋 — Data Scientist & Machine Learning Engineer
+**I build ML systems that work in the real world, not just in notebooks.** From data pipelines to APIs to monitoring after launch.
 
-Hi, I'm Bhim, a Machine Learning Engineer and Data Scientist who enjoys turning messy, real-world problems into ML systems that actually run in production.
-
-For almost four years at **TCS**, I worked on a Fortune 500 retail technology account, building demand forecasting, NLP, and computer vision solutions that had to perform reliably at scale. That experience taught me that a good model is only half the job. The other half is the data pipeline, the API, the deployment, and the monitoring around it.
-
-I'm now completing my **MCA in AI/ML at Uttaranchal University**, and I recently finished an **ML internship at SmartED Innovations**, where I worked on model training, data pipelines, and NLP/LLM features. Alongside my studies, I build end-to-end projects in public. Each one ships with an API, Docker containerization, experiment tracking, and CI where it makes sense.
-```
 > "Code that ships, not code that stays in a notebook."
-```
 
-🔭 **Building** - production-grade ML projects: computer vision, predictive maintenance, and multi-agent LLM systems 
-<br clear="both"/>
-🌱 **Learning** - agentic AI, LangGraph orchestration, and MLOps at scale
-<br clear="both"/>
-👯 **Collaborating on** - computer vision, predictive maintenance, and multi-agent LLM projects
-<br clear="both"/>
-💬 **Ask me about** - Python, ML/DL, NLP, CV, FastAPI, Docker, MLflow
-<br clear="both"/>
-📫 **Open to** - Data Scientist and Machine Learning Engineer roles
+| | |
+|:---|:---|
+| 💼 **Experience** | 3+ years as Data Scientist at **TCS** (enterprise retail client) |
+| 🧪 **Recent** | ML Intern at **SmartED Innovations** (LLM and NLP features) |
+| 🎓 **Studying** | MCA in AI/ML at **Uttaranchal University** (2025 – Present) |
+| 📍 **Location** | Bangalore, India |
+| 📫 **Open to** | Data Scientist and ML Engineer roles |
 
-<br clear="both"/>
+### ✨ What I've Done
+- 📈 **Forecasting:** Built and tested demand forecasting models (ARIMA, Prophet, LSTM) for a large retail client
+- 🔍 **NLP and Vision:** Delivered BERT-based product search ranking, sentiment analysis, and quality-control computer vision
+- ⚙️ **Production ML:** Shipped models through FastAPI, Docker, Kubernetes, MLflow, and CI/CD
+- 🛡️ **Model monitoring:** Built drift detection with Prometheus so predictions stay trustworthy over time
+- 🤖 **LLM apps:** Built features with LangChain and the OpenAI API
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
+### 🏅 Certifications
+![GCP](https://img.shields.io/badge/Google_Cloud-Professional_ML_Engineer-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft-Azure_Data_Scientist-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Power BI](https://img.shields.io/badge/Microsoft-Power_BI_Analyst-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+### 🚀 Right Now
+🔭 **Building:** computer vision, predictive maintenance, and multi-agent AI systems
+🌱 **Learning:** agentic AI, LangGraph, and MLOps at scale
+💬 **Ask me about:** Python, ML/DL, NLP, Computer Vision, FastAPI, Docker, MLflow
 
 ### 🪐 Tech Orbit - Live SVG Visualization
 
