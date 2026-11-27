@@ -113,86 +113,30 @@ timeline
 ## 🛠️ Featured Projects
 
 <details open>
+<summary><b>💳 <a href="https://github.com/BhimAIEngineer/financial_fraud_detection">Financial Fraud Detection</a></b></summary>
+<br/>
+
+Fraud classifier (Logistic Regression and XGBoost) trained on data with under 0.2% fraud, using class weights and SMOTE and judged on PR-AUC and recall, since accuracy says little at that imbalance. The decision threshold is tuned against a cost function that treats a missed fraud case as 10x worse than a false alarm, and SHAP explains individual predictions.
+
+`Python` `scikit-learn` `XGBoost` `imbalanced-learn` `SHAP` `SMOTE` `PR-AUC`
+</details>
+
+<details>
+<summary><b>🧪 <a href="https://github.com/BhimAIEngineer/ab-testing-framework">A/B Testing & Experimentation Framework</a></b></summary>
+<br/>
+
+End-to-end framework simulating a search-ranking rollout for 20,000 users. Sample ratio mismatch and pre-period checks confirm the randomization before any result is read. The effect is tested with chi-square, Welch's t-test, Mann-Whitney U and a bootstrap confidence interval. CUPED variance reduction cut variance by about 5% on simulated data, and a Streamlit dashboard serves stakeholders.
+
+`Python` `Hypothesis Testing` `Bootstrap` `CUPED` `SRM Analysis` `Streamlit`
+</details>
+
+<details>
 <summary><b>👥 <a href="https://github.com/BhimAIEngineer/churn-ltv-framework">Customer Churn & Cohort LTV Prediction</a></b></summary>
 <br/>
 
-End-to-end ML framework for customer churn prediction and cohort-based Customer Lifetime Value estimation, focused on segmentation, retention analysis, and data-driven business insights.
+End-to-end churn and customer lifetime value framework. Behavioral and trend features reach an AUC of 0.88 on 3-month churn prediction. Survival analysis and cohort segmentation separate high-value customers from at-risk ones, and a Streamlit dashboard lets stakeholders reproduce the retention results.
 
-`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Seaborn` `Feature Engineering` `Churn Prediction` `Cohort Analysis` `LTV Modeling`
-</details>
-
-<details>
-<summary><b>🧪 <a href="https://github.com/BhimAIEngineer/ab-testing-framework">Search Algorithm A/B Test - Impact Analysis Framework</a></b></summary>
-<br/>
-
-End-to-end experimentation framework for evaluating a new search ranking algorithm: statistical testing, experiment health checks, CUPED variance reduction, and interactive impact analysis.
-
-`Python` `Pandas` `SciPy` `Streamlit` `A/B Testing` `CUPED` `SRM Analysis` `Bootstrap CI` `Chi-Square` `Welch's t-test` `Mann-Whitney U`
-</details>
-
-<details>
-<summary><b>🏭 <a href="https://github.com/BhimAIEngineer/industrial-defect-detection">Industrial Defect Detection System</a></b></summary>
-<br/>
-
-Real-time computer vision system for catching manufacturing defects on the line before the part ships. Built with an object-detection pipeline, served via API, containerized, and tracked with an experiment-tracking layer - plus CI and a live dashboard.
-
-`YOLOv8` `FastAPI` `Docker` `MLflow` `CI/CD` `Streamlit`
-</details>
-
-<details>
-<summary><b>🏥 <a href="https://github.com/BhimAIEngineer/healthcare-triage-agent">Multi-Agent Healthcare Triage Assistant</a></b> — <i>in progress</i></summary>
-<br/>
-
-Cooperating LangGraph agents dividing triage work instead of a single monolithic prompt, combining image-based and tabular diagnosis into one system with explainable predictions.
-
-`LangGraph` `Agentic Workflows` `LLM Orchestration` `SHAP`
-</details>
-
-<details>
-<summary><b>✈️ <a href="https://github.com/BhimAIEngineer/predictive-maintenance-rul">Predictive Maintenance - Remaining Useful Life</a></b></summary>
-<br/>
-
-Remaining Useful Life prediction on NASA CMAPSS turbofan engine data, backed by a cost-simulation model showing the case for predictive over reactive maintenance.
-
-`XGBoost` `LSTM` `FastAPI` `Streamlit` `Cost Simulation`
-</details>
-
-<details>
-<summary><b>🩺 Disease Prediction & Medical Diagnosis System</b></summary>
-<br/>
-
-Production-grade system combining a CNN for image-based diagnosis with a custom ANN for tabular diagnosis, with explainability, an API layer, containerization, and CI.
-
-`ResNet50` `Custom ANN` `SHAP` `FastAPI` `Docker` `MLflow` `GitHub Actions`
-</details>
-
-<br/>
-
-<details>
-<summary><b>📄 <a href="https://github.com/BhimAIEngineer/doc-extraction-agent">Document Extraction Agent</a></b></summary>
-<br/>
-
-LangGraph-based agent that extracts structured data from documents, shipped with an evaluation harness so extraction quality is measured instead of assumed.
-
-`Python` `LangGraph` `Agentic Workflows` `Evaluation Harness`
-</details>
-
-<details>
-<summary><b>🚓 KSP Crime Intelligence Chatbot</b> — <i>hackathon build</i></summary>
-<br/>
-
-Multilingual crime-intelligence assistant built for a police-department hackathon challenge: natural-language querying over crime data, 7-language support, voice input/output, interactive visualizations, and auto-generated PDF reports.
-
-`React` `NLP` `Multilingual` `Data Visualization`
-</details>
-
-<details>
-<summary><b>🌐 <a href="https://bhimaiengineer.github.io/bhim-portfolio/">AI/ML Portfolio Website</a></b> — <i>live</i></summary>
-<br/>
-
-Personal portfolio site, live on GitHub Pages, showcasing projects across Generative AI, Agentic AI, NLP, Computer Vision, and Deep Learning. Source on [GitHub](https://github.com/BhimAIEngineer/bhim-portfolio).
-
-`HTML` `CSS` `JavaScript` `GitHub Pages`
+`Python` `scikit-learn` `XGBoost` `Survival Analysis` `Cohort Analysis` `Streamlit`
 </details>
 
 ## 🧰 Technical Skills
