@@ -81,13 +81,16 @@ I'm now completing my **MCA in AI/ML at Uttaranchal University**, and I recently
 
 ## 🧩 LeetCode Stats
 
-<div align="center">
-<a href="https://leetcode.com/bhim-rajbhar">
-  <img src="https://leetcard.jacoblin.cool/bhim-rajbhar?theme=dark&font=Baloo%202&ext=heatmap&border=0&hide_border=true&bg_color=0D1117" alt="LeetCode Stats Card" width="95%" />
-</a>
-</div>
+<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://leetcode.com/static/images/badges/2024/gif/2024-02.gif" width="70" /></a>
+<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://leetcode.com/static/images/badges/2024/gif/2024-03.gif" width="70" /></a>
+<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-200.gif" width="70" /></a>
+<a href="https://leetcode.com/bhim-rajbhar/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-100.gif" width="70" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
+<a href="https://leetcode.com/bhim-rajbhar/">
+  <img src="https://leetcard.jacoblin.cool/bhim-rajbhar?theme=dark&font=Nunito&ext=heatmap" width="650" />
+</a>
+
+---
 
 ## 💼 Professional Experience
 
