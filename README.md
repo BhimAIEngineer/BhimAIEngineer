@@ -47,13 +47,13 @@
 
 <img align="right" width="360" src="https://raw.githubusercontent.com/DenverCoder1/DenverCoder1/main/desktop.gif" alt="Coding Animation" />
 
-Hi, I'm Bhim, a Machine Learning Engineer and Data Scientist who enjoys turning messy, real-world problems into ML systems that actually run in production.
+Hi, I'm Bhim! 👋 I'm a Machine Learning Engineer and Data Scientist. I build smart programs that learn from data and solve real problems.
 
-For almost four years at **TCS**, I worked on a Fortune 500 retail technology account, building demand forecasting, NLP, and computer vision solutions that had to perform reliably at scale. That experience taught me that a good model is only half the job. The other half is the data pipeline, the API, the deployment, and the monitoring around it.
+I worked at **TCS** for 3+ years. There I built tools that predict product demand, understand text, and spot problems in images for a big retail company. I learned that a good model is not enough. It also needs clean data, a working API, and regular checks after it goes live.
 
-I'm now completing my **MCA in AI/ML at Uttaranchal University**, and I recently finished an **ML internship at SmartED Innovations**, where I worked on model training, data pipelines, and NLP/LLM features. Alongside my studies, I build end-to-end projects in public. Each one ships with an API, Docker containerization, experiment tracking, and CI where it makes sense.
-```
-> "Code that ships, not code that stays in a notebook."
+Right now I'm doing my **MCA in AI/ML at Uttaranchal University**. I also finished an **ML internship at SmartED Innovations**, where I worked on AI features that use language models.
+
+In my free time I build full projects and share them here on GitHub. Each project is ready to use, with an API, Docker, and tracking of every experiment.
 ```
 
 🔭 **Building** - production-grade ML projects: computer vision, predictive maintenance, and multi-agent LLM systems 
