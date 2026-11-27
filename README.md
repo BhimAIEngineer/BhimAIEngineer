@@ -79,10 +79,8 @@
 
 ### 🪐 Tech Orbit - Live SVG Visualization
 
-### 🪐 Tech Orbit - Live SVG Visualization
-
 <div align="center">
-<img src="./tech-orbit.svg" width="880" alt="Animated Tech Orbit" />
+<img src="./tech-orbit.svg" width="1000" alt="Animated Tech Orbit" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%" width="100%"/>
