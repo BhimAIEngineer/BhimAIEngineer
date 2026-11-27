@@ -45,7 +45,7 @@
 
 ## 👨‍💻 About Me
 
-### Hi, I'm Bhim 👋 — Data Scientist & Machine Learning Engineer
+### Hi, I'm Bhim 👋 - Data Scientist & Machine Learning Engineer
 **I build ML systems that work in the real world, not just in notebooks.** From data pipelines to APIs to monitoring after launch.
 
 > "Code that ships, not code that stays in a notebook."
@@ -72,7 +72,9 @@
 
 ### 🚀 Right Now
 🔭 **Building:** computer vision, predictive maintenance, and multi-agent AI systems
+<br/>
 🌱 **Learning:** agentic AI, LangGraph, and MLOps at scale
+<br/>
 💬 **Ask me about:** Python, ML/DL, NLP, Computer Vision, FastAPI, Docker, MLflow
 
 ### 🪐 Tech Orbit - Live SVG Visualization
